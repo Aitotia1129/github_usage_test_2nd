@@ -4,7 +4,7 @@
 int main()
 {
     while (true) {
-
+        printf("He loves Hirano.\n");
     }
 }
 
